@@ -287,10 +287,9 @@ This project strengthened practical understanding of:
 
 # Author
 
-**Avinash Tanti**
+**Prathit Patel**
 
-M.Tech, Communication Engineering & Networks  
-National Institute of Technology Karnataka (NITK), Surathkal
+
 
 ---
 
